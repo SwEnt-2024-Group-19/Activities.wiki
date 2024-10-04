@@ -11,12 +11,15 @@
 * As an organizer I want to be able to create an activity.
 * As a user I want to be able to report suspicious activities.
 * As an organizer I want to be able to report any enrolled person misbehaviour.
-* User story
-* User story
-* User story
-* User story
-* User story
-* User story
+* As a guest, I want to be able to browse activities without logging in, so I can explore what’s available before creating an account.
+* As an organizer, I want to be able to edit or cancel an activity, so I can manage changes effectively.
+* As a participant, I want to receive notifications about upcoming activities I have enrolled in, so I don't miss out on events I’m interested in.
+* As an organizer, I want to track attendance and no-shows for activities, so I can keep better records and manage future events.
+* As a participant, I want to be able to bookmark or save activities for later, so I can revisit them when I’m ready to join.
+* As an organizer, I want to be able to set a maximum number of participants for an activity, so I can control the size and ensure a manageable group.
+* As a participant, I want to receive recommendations based on my previous activities or interests, so I can discover new and relevant activities more easily.
+* As an organizer I want to be able to switch to my participant account.
+* As an organizer I want to be able to preview my activites from the participant pov.
 * User story
 * User story
 * User story
