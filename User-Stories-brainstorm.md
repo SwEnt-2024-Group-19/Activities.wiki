@@ -20,7 +20,13 @@
 * As a participant, I want to receive recommendations based on my previous activities or interests, so I can discover new and relevant activities more easily.
 * As an organizer I want to be able to switch to my participant account.
 * As an organizer I want to be able to preview my activites from the participant pov.
-* User story
-* User story
-* User story
+* As a user, I want the option to choose the gender of participants for activities to ensure the experience is enjoyable.
+* As an activity organizer, I want to confirm the attendance of all participants to efficiently manage my time.
+* As a user, I need to view activities over several days to effectively organize my weekly schedule.
+
+
+
+
+
+
 
