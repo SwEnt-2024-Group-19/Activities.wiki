@@ -1,1 +1,1 @@
-### Here is the link of the [app](https://webapp.diawi.com/install/yH8BVe)
+### Here is the link of the [app](https://i.diawi.com/d4DqFR)
